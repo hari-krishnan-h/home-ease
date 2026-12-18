@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: homeease-api-hari-krishnan-h
+    runtime: docker
+    plan: free
+    rootDir: HomeEase-backend
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ADMIN_NAME
+        value: HomeEase Admin
+      - key: ADMIN_EMAIL
+        value: admin@homeease.local
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_ORIGIN
+        value: https://homeease-web-hari-krishnan-h.onrender.com
+
+  - type: web
+    name: homeease-web-hari-krishnan-h
+    runtime: static
+    rootDir: HomeEase-frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://homeease-api-hari-krishnan-h.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
