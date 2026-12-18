@@ -1,0 +1,110 @@
+/* =========================
+   BOOKING PAGE
+========================= */
+
+.book-service-page{min-height:100vh;padding:35px 20px 24px;background:#f8faf6;color:#26382e;font-family:"DM Sans","Segoe UI",sans-serif}.book-service-container{max-width:870px;margin:0 auto}.book-service-back{display:inline-flex;align-items:center;gap:7px;margin-bottom:17px;padding:7px 0;border:0;background:none;color:#698171;font-size:11px;font-weight:700;cursor:pointer}.book-service-back:hover{color:#34775a}.book-service-header{margin-bottom:20px}.book-service-header>span{color:#4a805d;font-size:9px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.book-service-header h1{margin:8px 0 5px;color:#293e32;font:700 28px Manrope,"Segoe UI",sans-serif;letter-spacing:-1px}.book-service-header p{margin:0;color:#849087;font-size:11px;line-height:1.6}.book-service-card{padding:23px 25px;border:1px solid #e7ede6;border-radius:12px;background:#fff;box-shadow:0 10px 30px #30433209}.book-service-title{margin-bottom:19px;padding-bottom:14px;border-bottom:1px solid #edf0eb}.book-service-title>span{color:#829286;font-size:8px;font-weight:700;letter-spacing:1.1px}.book-service-title h2{margin:5px 0 0;color:#35473b;font:700 17px Manrope,"Segoe UI",sans-serif}.book-service-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 17px}.book-input-group{position:relative;display:flex;min-width:0;flex-direction:column;gap:6px}.book-input-group.full-width{grid-column:1/-1}.book-input-group label{color:#4f5f53;font-size:10px;font-weight:700}.book-input-group input:not([type=file]),.book-input-group select,.book-input-group textarea{width:100%;min-height:39px;padding:10px 11px;border:1px solid #e1e8e1;border-radius:6px;outline:none;background:#fcfdfb;color:#435248;font:11px "DM Sans","Segoe UI",sans-serif;transition:border-color .15s,box-shadow .15s}.book-input-group textarea{min-height:105px;resize:vertical;line-height:1.55}.book-input-group input:focus,.book-input-group select:focus,.book-input-group textarea:focus{border-color:#7fa98a;box-shadow:0 0 0 3px #eaf3eb}.book-input-group input::placeholder,.book-input-group textarea::placeholder{color:#a4aea6}.book-character-count{align-self:flex-end;margin-top:-2px;color:#9aa49b;font-size:8px}.book-service-note{display:flex;align-items:flex-start;gap:9px;margin-top:15px;padding:10px 11px;border:1px solid #e7eee4;border-radius:7px;background:#f5f8f2;color:#788779}.book-service-note>span{color:#719171;font-size:12px}.book-service-note p{margin:0;font-size:9px;line-height:1.5}.book-service-note[role=note]{border-color:#e1ebdf;background:#eff5ed}.book-service-error{margin:12px 0 0;padding:10px 12px;border-radius:7px;background:#fff1ef;color:#a14639;font-size:10px}.book-service-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:19px;padding-top:15px;border-top:1px solid #edf0eb}.book-cancel-button,.book-submit-button{min-height:37px;padding:0 14px;border-radius:6px;font-size:10px;font-weight:700;cursor:pointer}.book-cancel-button{border:1px solid #e2e9e1;background:#fff;color:#657469}.book-cancel-button:hover{background:#f6f8f5}.book-submit-button{border:0;background:#34775a;color:#fff;box-shadow:0 4px 11px #34775a20}.book-submit-button:hover{background:#285f45}.book-service-footer{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:17px;color:#99a39a;font-size:9px}.book-service-footer span{color:#76a17e;font-size:12px}
+
+/* =========================
+   ISSUE IMAGE UPLOAD
+========================= */
+
+.book-image-upload {
+  border: 1px dashed #cfd5e2;
+  border-radius: 10px;
+  background: #fafbfe;
+  padding: 16px;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+
+.book-image-upload:hover {
+  border-color: #87ab8b;
+  background: #f5f8f2;
+}
+
+.book-image-upload input[type="file"] {
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.book-image-upload-text {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.book-upload-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  background: #eaf2e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.book-image-upload-text strong {
+  display: block;
+  color: #343c50;
+  font-size: 12px;
+}
+
+.book-image-upload-text p {
+  margin: 4px 0 0;
+  color: #8992a5;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.book-image-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.book-image-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 11px;
+  border: 1px solid #e4e7ee;
+  border-radius: 8px;
+  background: #fbfcfe;
+}
+
+.book-image-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #596276;
+  font-size: 11px;
+}
+
+.book-image-remove {
+  flex-shrink: 0;
+  padding: 5px 9px;
+  border: 1px solid #e8d8d2;
+  border-radius: 6px;
+  background: #fbf5f2;
+  color: #a66c55;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.book-image-remove:hover {
+  background: #f4e7e1;
+}
+
+@media(max-width:600px){.book-service-page{padding:23px 14px 18px}.book-service-header h1{font-size:24px}.book-service-card{padding:17px 14px}.book-service-grid{grid-template-columns:1fr;gap:13px}.book-input-group.full-width{grid-column:auto}.book-service-actions{display:grid;grid-template-columns:1fr 1.35fr}.book-cancel-button,.book-submit-button{padding:0 9px}.book-service-note{margin-top:12px}}
+
+

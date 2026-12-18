@@ -1,0 +1,232 @@
+.technician-reviews-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #f8faf6;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  color: #26382e;
+}
+
+.technician-reviews-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Back */
+
+.reviews-back-button {
+  margin-bottom: 20px;
+  padding: 9px 14px;
+  border: 1px solid #e0e3eb;
+  border-radius: 9px;
+  background: white;
+  color: #34775a;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reviews-back-button:hover {
+  background: #34775a;
+  color: white;
+  border-color: #34775a;
+}
+
+/* Header */
+
+.reviews-header span {
+  color: #34775a;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.reviews-header h1 {
+  margin: 8px 0;
+  font-size: 34px;
+}
+
+.reviews-header p {
+  margin: 0 0 25px;
+  color: #849087;
+  font-size: 14px;
+}
+
+/* Summary */
+
+.rating-summary-card {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 22px;
+  padding: 28px;
+  background: white;
+  border: 1px solid #e7eaf0;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(20, 30, 50, 0.06);
+}
+
+.average-rating {
+  text-align: center;
+}
+
+.average-rating strong {
+  display: block;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.summary-stars {
+  margin: 5px 0;
+  color: #f5b400;
+  font-size: 22px;
+  letter-spacing: 3px;
+}
+
+.average-rating p {
+  margin: 5px 0 0;
+  color: #7d8a80;
+  font-size: 12px;
+}
+
+/* Review List */
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-card {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e7eaf0;
+  border-radius: 16px;
+  box-shadow: 0 7px 22px rgba(20, 30, 50, 0.04);
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.review-top h3 {
+  margin: 0 0 7px;
+  font-size: 14px;
+}
+
+.review-stars {
+  color: #f5b400;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+.review-stars span {
+  color: #d9dde5;
+}
+
+.review-date {
+  color: #9aa2b1;
+  font-size: 11px;
+}
+
+.review-text {
+  margin: 15px 0 0;
+  color: #626d80;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Empty State */
+
+.no-reviews {
+  padding: 70px 25px;
+  background: white;
+  border: 1px solid #e7eaf0;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.no-reviews-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px;
+  border-radius: 16px;
+  background: #eaf2e8;
+  color: #34775a;
+  font-size: 26px;
+}
+
+.no-reviews h2 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.no-reviews p {
+  margin: 0;
+  color: #7d8a80;
+  font-size: 13px;
+}
+
+/* Loading */
+
+.reviews-loading {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(20, 30, 50, 0.06);
+}
+
+.reviews-loader {
+  width: 32px;
+  height: 32px;
+  margin: 0 auto 15px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #34775a;
+  border-radius: 50%;
+  animation: reviews-spin 0.8s linear infinite;
+}
+
+@keyframes reviews-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .technician-reviews-page {
+    padding: 30px 15px;
+  }
+
+  .reviews-header h1 {
+    font-size: 28px;
+  }
+
+  .rating-summary-card {
+    padding: 22px;
+  }
+
+  .average-rating strong {
+    font-size: 36px;
+  }
+
+  .review-card {
+    padding: 18px;
+  }
+
+  .review-top {
+    flex-direction: column;
+  }
+}
+
+

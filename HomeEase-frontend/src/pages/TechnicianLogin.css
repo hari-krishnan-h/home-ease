@@ -1,0 +1,298 @@
+.technician-login-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #f8faf6;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  color: #26382e;
+}
+
+.technician-login-container {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.technician-login-brand {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.technician-login-brand > span {
+  color: #34775a;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.technician-login-brand h1 {
+  margin: 8px 0 7px;
+  font-size: 32px;
+}
+
+.technician-login-brand p {
+  margin: 0;
+  color: #849087;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.technician-login-card {
+  padding: 30px;
+  border: 1px solid #e5e7ee;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 35px rgba(20, 30, 50, 0.07);
+}
+
+/* Card Header */
+
+.technician-login-card-header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.technician-login-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #eaf2e8;
+  font-size: 20px;
+}
+
+.technician-login-card-header h2 {
+  margin: 0 0 4px;
+  font-size: 19px;
+}
+
+.technician-login-card-header p {
+  margin: 0;
+  color: #7d8a80;
+  font-size: 11px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.technician-input-group {
+  margin-bottom: 18px;
+}
+
+.technician-input-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #596276;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.technician-input-group input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #dfe3eb;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfe;
+  color: #33453a;
+  font-family: inherit;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.technician-input-group input:focus {
+  border-color: #34775a;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.08);
+}
+
+.technician-input-group input::placeholder {
+  color: #a0a7b5;
+}
+
+/* Password */
+
+.technician-password-wrapper {
+  position: relative;
+}
+
+.technician-password-wrapper input {
+  padding-right: 65px;
+}
+
+.technician-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  padding: 5px;
+  border: none;
+  background: transparent;
+  color: #34775a;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+/* =========================
+   OPTIONS
+========================= */
+
+.technician-login-options {
+  display: flex;
+  justify-content: flex-end;
+  margin: -3px 0 17px;
+}
+
+.technician-login-options button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #34775a;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.technician-login-error {
+  margin-bottom: 15px;
+  padding: 10px 12px;
+  border: 1px solid #f0b5b5;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #c73737;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.technician-login-submit {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #34775a;
+  border-radius: 9px;
+  background: #34775a;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.technician-login-submit:hover {
+  border-color: #285f45;
+  background: #285f45;
+}
+
+/* =========================
+   REGISTER
+========================= */
+
+.technician-register-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f5;
+  color: #7d8a80;
+  font-size: 11px;
+}
+
+.technician-register-link button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #34775a;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================
+   BACK
+========================= */
+
+.technician-login-back {
+  display: block;
+  margin: 20px auto 0;
+  padding: 9px 14px;
+  border: 1px solid #e0e3eb;
+  border-radius: 9px;
+  background: white;
+  color: #34775a;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.technician-login-back:hover {
+  border-color: #34775a;
+  background: #34775a;
+  color: white;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.technician-login-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #9aa2b1;
+  font-size: 10px;
+}
+
+.technician-login-footer span {
+  margin-right: 5px;
+  color: #22c55e;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+  .technician-login-page {
+    padding: 30px 15px;
+  }
+
+  .technician-login-brand h1 {
+    font-size: 28px;
+  }
+
+  .technician-login-card {
+    padding: 23px 18px;
+  }
+
+  .technician-register-link {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
+
+

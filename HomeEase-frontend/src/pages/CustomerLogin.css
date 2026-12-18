@@ -1,0 +1,349 @@
+.customer-login-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8faf6;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  color: #26382e;
+  box-sizing: border-box;
+}
+
+.customer-login-container {
+  width: 100%;
+  max-width: 1050px;
+  display: grid;
+  grid-template-columns: 1fr 430px;
+  gap: 55px;
+  align-items: center;
+}
+
+/* =========================================================
+   LEFT SIDE
+========================================================= */
+
+.customer-login-info {
+  padding: 20px;
+}
+
+.login-brand {
+  color: #34775a;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.customer-login-info h1 {
+  margin: 12px 0 15px;
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.customer-login-info > p {
+  max-width: 520px;
+  margin: 0;
+  color: #697386;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Features */
+
+.login-features {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.login-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.login-feature > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #eaf2e8;
+  color: #34775a;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.login-feature strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.login-feature p {
+  margin: 0;
+  color: #7d8a80;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   LOGIN CARD
+========================================================= */
+
+.customer-login-card {
+  padding: 35px;
+  background: white;
+  border: 1px solid #e7eaf0;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(20, 30, 50, 0.08);
+}
+
+/* Header */
+
+.login-card-header {
+  margin-bottom: 28px;
+}
+
+.login-card-header h2 {
+  margin: 0 0 8px;
+  font-size: 25px;
+}
+
+.login-card-header p {
+  margin: 0;
+  color: #7d8a80;
+  font-size: 13px;
+}
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.login-input-group {
+  margin-bottom: 20px;
+}
+
+.login-input-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #4d5668;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.login-input-group input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dfe3eb;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfe;
+  color: #33453a;
+  font-family: inherit;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.login-input-group input:focus {
+  border-color: #34775a;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.08);
+}
+
+.login-input-group input::placeholder {
+  color: #a1a8b5;
+}
+
+/* Validation */
+
+.login-error {
+  display: block;
+  margin-top: 6px;
+  color: #c73737;
+  font-size: 11px;
+}
+
+/* =========================================================
+   OPTIONS
+========================================================= */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 0 20px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #697386;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.remember-me input {
+  width: 14px;
+  height: 14px;
+  accent-color: #34775a;
+}
+
+.forgot-password {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #34775a;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   MESSAGE
+========================================================= */
+
+.login-message {
+  margin-bottom: 15px;
+  padding: 11px 13px;
+  border: 1px solid #b9e6ca;
+  border-radius: 8px;
+  background: #ecfdf3;
+  color: #16834b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.customer-login-button {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #34775a;
+  border-radius: 9px;
+  background: #34775a;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.customer-login-button:hover {
+  background: #285f45;
+  border-color: #285f45;
+}
+
+/* =========================================================
+   REGISTER
+========================================================= */
+
+.register-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 23px;
+  color: #7d8a80;
+  font-size: 11px;
+}
+
+.register-link button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #34775a;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-link button:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.login-back-button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 8px 12px;
+  border: 1px solid #e0e3eb;
+  border-radius: 8px;
+  background: white;
+  color: #596276;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-back-button:hover {
+  background: #f5f6f8;
+  color: #34775a;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 850px) {
+  .customer-login-container {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    gap: 25px;
+  }
+
+  .customer-login-info {
+    padding: 0;
+    text-align: center;
+  }
+
+  .customer-login-info > p {
+    margin: 0 auto;
+  }
+
+  .login-features {
+    display: none;
+  }
+
+  .customer-login-info h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 500px) {
+  .customer-login-page {
+    padding: 25px 15px;
+  }
+
+  .customer-login-card {
+    padding: 25px 20px;
+  }
+
+  .customer-login-info h1 {
+    font-size: 32px;
+  }
+
+  .login-options {
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+

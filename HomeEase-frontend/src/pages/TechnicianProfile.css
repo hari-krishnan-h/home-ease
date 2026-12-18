@@ -1,0 +1,310 @@
+/* src/pages/TechnicianProfile.css */
+
+.technician-profile-page {
+  min-height: 100vh;
+  padding: 45px 20px;
+  background: #f8faf6;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  color: #26382e;
+}
+
+.technician-profile-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.technician-profile-back {
+  margin-bottom: 22px;
+  padding: 9px 14px;
+  border: 1px solid #e0e3eb;
+  border-radius: 9px;
+  background: white;
+  color: #34775a;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.technician-profile-back:hover {
+  background: #34775a;
+  color: white;
+}
+
+.technician-profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.technician-profile-header > div:first-child > span {
+  color: #34775a;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.technician-profile-header h1 {
+  margin: 7px 0;
+  font-size: 34px;
+}
+
+.technician-profile-header p {
+  margin: 0;
+  color: #849087;
+  font-size: 14px;
+}
+
+.technician-profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #34775a;
+  color: white;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.technician-profile-card {
+  padding: 28px;
+  border: 1px solid #e7eaf0;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(20, 30, 50, 0.05);
+}
+
+.technician-profile-success {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #edf6ef;
+  color: #397451;
+  font-size: 12px;
+}
+
+.profile-card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.profile-card-title span {
+  color: #8992a5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.profile-card-title h2 {
+  margin: 6px 0 0;
+  font-size: 19px;
+}
+
+.profile-edit-button {
+  padding: 9px 13px;
+  border: 1px solid #c6d9c7;
+  border-radius: 8px;
+  background: #f3f7f1;
+  color: #34775a;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profile-edit-button:hover {
+  background: #eaf2e8;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.profile-input-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #596276;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.profile-input-group input,
+.profile-input-group select,
+.profile-input-group textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #dfe3eb;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfe;
+  color: #33453a;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.profile-input-group textarea {
+  resize: vertical;
+}
+
+.profile-input-group input:focus,
+.profile-input-group select:focus,
+.profile-input-group textarea:focus {
+  border-color: #34775a;
+  background: white;
+}
+
+.profile-input-group input:disabled,
+.profile-input-group select:disabled,
+.profile-input-group textarea:disabled {
+  background: #f8f9fc;
+  color: #626d80;
+  cursor: default;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f5;
+}
+
+.profile-save-button,
+.profile-cancel-button {
+  padding: 10px 17px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profile-save-button {
+  border: 1px solid #34775a;
+  background: #34775a;
+  color: white;
+}
+
+.profile-save-button:hover {
+  background: #285f45;
+}
+
+.profile-cancel-button {
+  border: 1px solid #dfe3eb;
+  background: white;
+  color: #596276;
+}
+
+.technician-profile-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+  margin-top: 18px;
+}
+
+.technician-profile-summary > div {
+  padding: 18px;
+  border: 1px solid #e7eaf0;
+  border-radius: 14px;
+  background: white;
+}
+
+.technician-profile-summary span {
+  display: block;
+  margin-bottom: 7px;
+  color: #8992a5;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.technician-profile-summary strong {
+  font-size: 16px;
+}
+
+.profile-active {
+  color: #16834b;
+}
+
+.technician-profile-footer {
+  margin-top: 22px;
+  text-align: center;
+  color: #9aa2b1;
+  font-size: 10px;
+}
+
+.technician-profile-footer span {
+  margin-right: 5px;
+  color: #22c55e;
+}
+
+@media (max-width: 650px) {
+  .technician-profile-page {
+    padding: 30px 15px;
+  }
+
+  .technician-profile-header {
+    align-items: flex-start;
+  }
+
+  .technician-profile-header h1 {
+    font-size: 28px;
+  }
+
+  .technician-profile-card {
+    padding: 20px;
+  }
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+
+  .technician-profile-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 450px) {
+  .technician-profile-header {
+    flex-direction: column;
+  }
+
+  .profile-card-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .profile-edit-button {
+    width: 100%;
+  }
+
+  .profile-actions {
+    flex-direction: column;
+  }
+
+  .profile-save-button,
+  .profile-cancel-button {
+    width: 100%;
+  }
+}
+
+
