@@ -1,71 +1,73 @@
-# HomeEase backend
+# HomeEase Backend
 
-Spring Boot REST API for the HomeEase React app. This backend includes customer and technician registration/login, JWT authentication, admin verification, booking lifecycle updates, reviews, notifications, payment records, file uploads, and starter service categories.
+Spring Boot REST API for the HomeEase home services platform. It provides customer and technician accounts, JWT authentication, service requests, technician verification, reviews, notifications, payment records, image uploads, and an admin DSA showcase.
 
 ## Requirements
 
 - Java 17 or newer
-- Internet access for the first run so Maven can download the build tools and dependencies
+- Internet access on the first run so Maven can download dependencies
+- MySQL 8 for the MySQL profile (optional for local development; H2 is the default)
 
-## Start it on Windows
+## Run with the local H2 database
 
-Open PowerShell in this folder (the folder containing `pom.xml`) and run:
+From this folder, the one containing `pom.xml`, run:
 
 ```powershell
 .\mvnw.cmd spring-boot:run
 ```
 
-The API starts at `http://localhost:8080`. The first startup creates a local H2 database under `data/`, creates six sample service categories, and creates the admin account below. Keep this terminal open while using HomeEase.
+The API starts at `http://localhost:8080`. The app creates its local H2 database under `data/` and loads starter service categories. Keep the terminal open while using the frontend.
 
-## Connect the frontend
+## Connect the React frontend
 
-In the frontend folder, copy `.env.example` to `.env` and keep this setting:
+In `HomeEase-frontend`, copy `.env.example` to `.env` and keep the local API URL:
 
 ```text
 VITE_API_BASE_URL=http://localhost:8080
 ```
 
-Then run `npm run dev` in the frontend folder and open `http://localhost:5173`. Register a customer account to start booking. Professional accounts must be verified by an admin before they can sign in.
+Then run `npm install` and `npm run dev` in the frontend folder. Open the local address printed by Vite and register a customer account. Technician accounts require administrator verification before they can provide services.
 
-## Local admin sign-in
+## Use MySQL
 
-- Email: `admin@homeease.local`
-- Password: `HomeEaseDemoAdmin2026!`
-
-Open `/admin/login` in the frontend to review technician applications and manage service categories. Set `ADMIN_EMAIL` and `ADMIN_PASSWORD` environment variables before starting the backend if you want different local credentials.
-
-## Connect to MySQL
-
-Run `database/schema.sql` in MySQL Workbench first. It creates the database, tables, indexes, constraints, status-history trigger, stored procedure, and starter categories. Then open PowerShell in this backend folder, set your local MySQL credentials, and start the MySQL profile:
+1. Run `database/schema.sql` in MySQL Workbench.
+2. In PowerShell in this backend folder, set your database values and select the MySQL profile:
 
 ```powershell
-$env:DB_URL="jdbc:mysql://localhost:3306/homeease_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
-$env:DB_USERNAME="root"
-$env:DB_PASSWORD="your-mysql-password"
-.\mvnw.cmd -Dspring-boot.run.profiles=mysql spring-boot:run
+$env:SPRING_PROFILES_ACTIVE = "mysql"
+$env:DB_USERNAME = "your-mysql-username"
+$env:DB_PASSWORD = "your-mysql-password"
+$env:FRONTEND_ORIGIN = "http://localhost:5173"
+.\mvnw.cmd spring-boot:run
 ```
 
-The backend uses a local H2 database by default. To use your MySQL database, start it with the `mysql` profile as shown above. The JWT secret can be changed with `JWT_SECRET`. Uploaded service-request photos are stored under `uploads/service-requests/` by default; set `UPLOAD_DIR` to change that location.
+If Vite uses another port, set `FRONTEND_ORIGIN` to the exact frontend origin. The MySQL profile uses the `homeease_db` database by default. Changing from H2 to MySQL starts a separate database; existing H2 accounts and requests are not copied over automatically.
 
-Switching from H2 to MySQL starts a separate database; existing H2 accounts and requests are not copied automatically. Register accounts again in the MySQL-backed app unless you plan to migrate that data.
+## Admin setup and security
 
-See `database/README.md` for the Workbench steps and SQL exercises.
+The application creates a local demo administrator if the configured email does not already exist. Set `ADMIN_NAME`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` environment variables before startup to use your own local values. Changing these variables later does not update an existing database row.
 
-## DSA showcase
+Before deploying, set unique production values for `ADMIN_PASSWORD`, `JWT_SECRET`, and the database credentials. Do not use development defaults on an internet-accessible service. Never commit passwords, tokens, or local `.env` files.
 
-After admin sign-in, open **DSA Lab** from the admin dashboard to run the Java demonstrations on current bookings and categories. See `docs/DSA-Walkthrough.md` for algorithms, complexity, and viva prompts.
+## SQL and DSA material
 
-## Useful endpoints
+- `database/README.md` explains the schema, MySQL Workbench setup, and SQL exercises.
+- `docs/DSA-Walkthrough.md` explains the admin DSA Lab and algorithm complexity.
+
+The DSA Lab is available to administrators from the frontend dashboard. It demonstrates searching, sorting, hashing, a linked list, stack, queue, recursion, and a binary search tree using HomeEase data.
+
+## Payment and uploads
+
+The checkout endpoint is a simulated demo flow. It records a payment and updates the request status; it does not process a real charge. Uploaded service-request images are stored under `uploads/service-requests/` by default. Set `UPLOAD_DIR` to change the local path; use persistent storage when hosting the application.
+
+## Example API routes
 
 - `POST /api/customers` and `POST /api/customers/login`
 - `POST /api/technicians` and `POST /api/technicians/login`
-- `POST /api/service-requests`; `GET /api/service-requests/customer/{customerId}`
+- `POST /api/service-requests`
 - `GET /api/technicians/requests?serviceCategory=Plumbing`
-- `PUT /api/technicians/requests/{requestId}/status?technicianId=1&status=ACCEPTED`
-- `GET /api/notifications?userId=1&userType=CUSTOMER`
-- `GET /api/reviews/technician/{technicianId}`
 - `GET /api/payments/customer/{customerId}`
-- `POST /api/payments/demo-checkout?requestId=1` records a clearly labeled simulated payment for a completed job; it does not charge real money.
-- `GET /api/dsa/showcase` returns the admin-only DSA examples for current HomeEase data.
+- `POST /api/payments/demo-checkout?requestId={requestId}`
+- `GET /api/dsa/showcase` (admin access required)
 
-Protected endpoints require `Authorization: Bearer <token>`. The frontend adds this token after a successful sign-in.
+Protected routes use `Authorization: Bearer <token>`.
